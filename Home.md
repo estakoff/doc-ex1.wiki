@@ -1,7 +1,6 @@
-#Welcome to the doc-ex1 wiki!
-
+#Welcome to the doc-ex1 
 ***
-***makes a directory test, goes into it, and then displays the hexdump of that photo
+makes a directory test, goes into it, and then displays the hexdump of that photo
 ***
 
 * Yes 
