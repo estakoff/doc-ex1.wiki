@@ -1,7 +1,7 @@
 Page 2 cuz i said so in reStructuredText
-+ yes
-+ yes
-+ c++ or python
+* yes
+* yes
+* c++ or python
 
 1. hi
 2. hi
